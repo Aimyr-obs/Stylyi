@@ -1,0 +1,88 @@
+<!doctype html>
+<html>
+<head>
+        <title>Стулья</title>
+        <meta charset="UTF-8">
+        <meta name="author" content="Тахтаулов Даниил">
+        <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="body">
+    <header>
+        <center><h1>Стулья и точка</h1></center>
+        <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="asort.html">Ассортимент</a></li>
+            <li><a href="cont.html">Контакты</a></li>
+            <li><a href="onas.html">О нас</a></li>
+        </ul>
+    </header>
+    <Main>
+        <div class="contact-info">
+            <h2>Наши контакты</h2>
+            <p>📞 Телефон: 8-800-СТУЛ-И-ТОЧКА</p>
+            <p>📧 Email: chairs@точка.сиди</p>
+            <p>🏢 Адрес: ул. ВамНеОбязЗнать, д. 7, этаж 4½</p>
+        </div>
+
+         <div class="contact-form">
+            <h3>Форма заказа</h3>
+            <form id="order-form">
+                <div class="form-group">
+                    <label for="name">Ваше имя:</label>
+                    <input type="text" id="name" name="name" required placeholder="Имя">
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Телефон:</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="+0 (000) 000-00-00">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="example@mail.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="chair-model">Модель стула:</label>
+                    <select id="chair-model" name="chair-model" required>
+                        <option value="">Выберите модель</option>
+                        <option value="classic">Стул "Классический" - 2 500 руб.</option>
+                        <option value="office">Стул "Офисный" - 5 800 руб.</option>
+                        <option value="bar">Стул "Барный" - 3 900 руб.</option>
+                        <option value="rocking">Стул "Кресло-качалка" - 8 200 руб.</option>
+                        <option value="folding">Стул "Складной" - 1 800 руб.</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="quantity">Количество:</label>
+                    <input type="number" id="quantity" name="quantity" min="1" value="1" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="address">Адрес доставки:</label>
+                    <textarea id="address" name="address" rows="3" required placeholder="ул. Пушкина, д. Калатушкина"></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="comments">Комментарий к заказу:</label>
+                    <textarea id="comments" name="comments" rows="3" placeholder="Дополнительные пожелания"></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Паспорт:</label>
+                    <input type="text" id="pasport" name="pasport" placeholder="Ваш паспорт">
+                </div>
+                <center>
+                    <button type="submit" class="submit-btn">Отправить заказ</button>
+                </center>
+            </form>
+        </div>
+    </Main>
+    <footer>
+        <p>&copy; 2099 Стулья и точка. Мы есть закон, нам не нужны ваши права 🐱.</p>
+    </footer>
+    </div>
+</body>
+</html>
